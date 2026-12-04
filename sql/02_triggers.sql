@@ -6,7 +6,7 @@
 -- A CHECK constraint can only look at the row being written. Every rule
 -- here compares the new row with a value in ANOTHER table (or with other
 -- rows), so it is written as a BEFORE INSERT/UPDATE trigger that raises
--- an error and stops the write. 9 triggers, 6 functions, at least one
+-- an error and stops the write. 9 triggers, 7 functions, at least one
 -- per module:
 --
 --   Part  Trigger                         Table               Rule
